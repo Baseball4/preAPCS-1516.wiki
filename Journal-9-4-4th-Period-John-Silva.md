@@ -1,0 +1,1 @@
+I think we will be making easy and normal beginner shapes and such.
